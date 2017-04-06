@@ -1,2 +1,2 @@
-This documents how to install Ubuntu on a Virtual Machine (**VM**)
+This documents how to install Ubuntu on a Virtual Machine VM
 
