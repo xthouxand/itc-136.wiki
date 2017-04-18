@@ -11,16 +11,16 @@ This documents how to install a Virtual Machine to run Ubuntu.
 
 5.) Click 3183-13 and select new ![](https://github.com/k0mbine/ITC-136/raw/master/1.PNG?raw=true)
 
-7.) For name type your initials-ubuntu-ITC136 ![](https://github.com/k0mbine/ITC-136/raw/master/3.PNG?raw=true)
+6.) For name type your initials-ubuntu-ITC136 ![](https://github.com/k0mbine/ITC-136/raw/master/3.PNG?raw=true)
 
-8.) Select Next ![](https://github.com/k0mbine/ITC-136/raw/master/4.PNG?raw=true)
+7.) Select Next ![](https://github.com/k0mbine/ITC-136/raw/master/4.PNG?raw=true)
 
-9.) For start up memory use 4096 MB and unselect dynamic memory ![](https://github.com/k0mbine/ITC-136/raw/master/5.PNG?raw=true)
+8.) For start up memory use 4096 MB and unselect dynamic memory ![](https://github.com/k0mbine/ITC-136/raw/master/5.PNG?raw=true)
 
-10.) Configure network connection by clicking the drop down and select "EXT" ![](https://github.com/k0mbine/ITC-136/raw/master/6.PNG?raw=true)
+9.) Configure network connection by clicking the drop down and select "EXT" ![](https://github.com/k0mbine/ITC-136/raw/master/6.PNG?raw=true)
 
-11.) Change size amount to 20 GB ![](https://github.com/k0mbine/ITC-136/raw/master/7.PNG?raw=true)
+10.) Change size amount to 20 GB ![](https://github.com/k0mbine/ITC-136/raw/master/7.PNG?raw=true)
 
-12.) Select install from bootable CD/DVD-ROM and then select Image file, browse to where you pasted ubuntu from the server ( this should have been the desktop) and press next. ![](https://github.com/k0mbine/ITC-136/raw/master/8.PNG?raw=true)
+11.) Select install from bootable CD/DVD-ROM and then select Image file, browse to where you pasted ubuntu from the server ( this should have been the desktop) and press next. ![](https://github.com/k0mbine/ITC-136/raw/master/8.PNG?raw=true)
 
-13.) This is the summary of the work completed. Press finish. ![](https://github.com/k0mbine/ITC-136/raw/master/9.PNG?raw=true)
+12.) This is the summary of the work completed. Press finish. ![](https://github.com/k0mbine/ITC-136/raw/master/9.PNG?raw=true)
