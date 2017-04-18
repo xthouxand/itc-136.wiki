@@ -11,8 +11,6 @@ This documents how to install Ubuntu on a Virtual Machine.
 
 5.) Click 3183-13 and select new ![](https://github.com/k0mbine/ITC-136/raw/master/1.PNG?raw=true)
 
-6.) Press next and make your name "your initials-itc136" ![](https://github.com/k0mbine/ITC-136/raw/master/2.PNG?raw=true)
-
 7.) For name type your initials-ubuntu-ITC136 ![](https://github.com/k0mbine/ITC-136/raw/master/3.PNG?raw=true)
 
 8.) Select Next ![](https://github.com/k0mbine/ITC-136/raw/master/4.PNG?raw=true)
