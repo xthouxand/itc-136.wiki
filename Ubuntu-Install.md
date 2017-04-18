@@ -1,4 +1,4 @@
-This documents how to install a Virtual Machine to run Ubuntu.
+This document explains how to install a Virtual Machine to run Ubuntu.
 
 
 1.) Within windows 10 click start/cortana and search "\\srv12" and press enter on the keyboard.
