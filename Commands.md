@@ -29,3 +29,17 @@ Command: The command used for it
 
 9.) The command "pstree | less" , list all processes running in a tree configuration
 
+---- BREAK TIME ----
+
+10.) Launching a process* type the command, "whereis libreoffice">>press enter>> copy and paste  "/usr/bin/libreoffice&" and libre office will open.
+
+11.) ls / (gives you all the files listed in root)
+
+12.) ls -1 (shows all the permissions on all the files and gives notification time)
+
+NOTE: "~" means Go back to the home directory
+
+
+
+
+
