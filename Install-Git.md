@@ -1,0 +1,1 @@
+1.) Sudo su>>enter password for your account>> type apt-get install git>> press enter>> press Y and press enter>>let it run>> type exit and press enter>> type pwd, enter>>type git clone https://github.com/xthouxand/itc-136.git>> this causes it to clone>> type ls -l, enter>> type histroy, enter>>
