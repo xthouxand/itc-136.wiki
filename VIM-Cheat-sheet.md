@@ -99,3 +99,6 @@ one is the thing we are replacing /1 with
 /g means to do it globally.
 
 * this command will turn 111 into oneoneone ot 102 into one02
+
+
+http://www.calmar.ws/vim/which_is_gvim.png
