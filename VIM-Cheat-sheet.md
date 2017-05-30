@@ -1,6 +1,4 @@
-Command mode:
 
-:
 
 :wq - write and quit
 
@@ -38,7 +36,7 @@ shif-u - undo
 
 CTRL-W-W - move between windows
 
-NOETS FOR 5/18/2017
+<b> NOTES FOR 5/18/2017 </b>
 
 How do i get to command mode: <ESC>
 
