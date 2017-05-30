@@ -1,4 +1,6 @@
+<b> Command mode: </b>
 
+:
 
 :wq - write and quit
 
