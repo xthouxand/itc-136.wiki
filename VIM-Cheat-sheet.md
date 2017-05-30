@@ -26,7 +26,7 @@ $ - goes to the end of a line
 
 dd - deletes line the cursor is on
 
-File:
+<b> File: </b>
 
 gg - go to top of file
 
