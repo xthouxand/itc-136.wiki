@@ -18,7 +18,7 @@ Command mode:
 
 :only - makes you only see the window your cursor is on in split mode
 
-Line:
+<b> Line: </b>
 
 $ - goes to the end of a line
 
